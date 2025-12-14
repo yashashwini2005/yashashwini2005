@@ -1,7 +1,9 @@
+<!-- Banner -->
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=36BCF7&center=true&vCenter=true&width=900&lines=Hi+there!+I'm+Yashashwini+Gummagatta;AI+%26+ML+Enthusiast;Full-Stack+Developer+%7C+React+%7C+Python;Always+Learning+New+Things" />
 </div>
 
+---
 
 # 💫 About Me  
 
@@ -68,10 +70,6 @@ A machine-learning model that classifies URLs into categories using NLP techniqu
 
 ---
 
-
-
----
-
 # 📊 GitHub Stats
 
 <p align="center">
@@ -84,4 +82,5 @@ A machine-learning model that classifies URLs into categories using NLP techniqu
 </p>
 
 ---
+
 
